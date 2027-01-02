@@ -1,19 +1,17 @@
 source "https://rubygems.org"
 
-ruby "4.0.3"
-
 gem "tsort"
-gem "rdoc", ">= 7.2"
-gem "net-imap", ">= 0.5.11"
+gem "rdoc"
+gem "net-imap"
 
 # Bundle edge Rails instead: gem "rails", github: "rails/rails", branch: "main"
 gem "rails", "~> 8.1.4"
 # Use sqlite3 as the database for local (non-Docker) development & test
-gem "sqlite3", ">= 2.1"
+gem "sqlite3"
 # Use PostgreSQL when DATABASE_URL is set (Docker dev stack + production)
-gem "pg", "~> 1.7"
+gem "pg"
 # Use the Puma web server [https://github.com/puma/puma]
-gem "puma", ">= 5.0"
+gem "puma"
 # Build JSON APIs with ease [https://github.com/rails/jbuilder]
 # gem "jbuilder"
 
@@ -48,25 +46,25 @@ group :development, :test do
   gem "debug", platforms: %i[mri windows], require: "debug/prelude"
 
   # Static analysis for security vulnerabilities [https://brakemanscanner.org/]
-  gem "brakeman", "~> 8.1", require: false
+  gem "brakeman", require: false
 
   # Scan the dependency graph for known CVEs (ruby-advisory-db)
-  gem "bundler-audit", "~> 0.9", require: false
+  gem "bundler-audit", require: false
 
   # Ruby Standard style [https://github.com/standardrb/standard]
   gem "standard", require: false
   gem "standard-rails", require: false
 end
 
-gem "devise", "~> 5.0", ">= 5.0.4"
-gem "devise-jwt", "~> 0.13.0"
+gem "devise"
+gem "devise-jwt"
 gem "jwt"
 gem "rack-cors"
-gem "rspec-rails", "~> 8.1"
-gem "shoulda-matchers", "~> 6.0"
-gem "sidekiq", "~> 8.1"
-gem "redis", "~> 6.1"
-gem "rack-attack", "~> 6.7"
-gem "sentry-ruby", "~> 7.3"
-gem "blueprinter", "~> 1.1"
-gem "action_policy", "~> 0.7"
+gem "rspec-rails"
+gem "shoulda-matchers"
+gem "sidekiq"
+gem "redis"
+gem "rack-attack"
+gem "sentry-ruby"
+gem "blueprinter"
+gem "action_policy"
