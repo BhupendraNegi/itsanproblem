@@ -75,7 +75,7 @@ itsanproblem/
 ├── secrets/
 │   ├── development.yml  # NEW — SOPS-encrypted
 │   └── production.yml   # NEW — SOPS-encrypted
-├── mise.toml            # NEW — pins ruby 4.0.3 + node
+├── mise.toml            # NEW — pins ruby 4.0.10 + node
 ├── docker-compose.yml   # REWRITE — postgres + valkey + backend + frontend
 ├── .env.example         # NEW — documents the env the stack reads
 ├── backend/
